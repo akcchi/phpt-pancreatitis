@@ -1,0 +1,13 @@
+name: phpt
+channels:
+  - defaults
+dependencies:
+  - python=3.13
+  - anaconda::jupyter
+  - anaconda::pandas
+  - conda-forge::odfpy
+  - anaconda::scikit-learn
+  - anaconda::seaborn
+  - imbalanced-learn
+  - py-xgboost
+prefix: /home/akcchi/miniconda3/envs/phpt
