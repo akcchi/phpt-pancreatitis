@@ -13,7 +13,8 @@ Recreate the conda environment using `environment.yml` i.e. by running
 ```
 conda env create -f environment.yml
 ```
+Activate the environment (`conda activate phpt`), then install additional Python packages using `requirements.txt` i.e. by running
+```
+pip install -r requirements.txt
+```
 Refer to [conda docs](https://docs.conda.io/projects/conda/en/25.3.x/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file) for more info.
-
-## Special thanks
-Supervisors P.S. (Imperial), H.S. (TIET), S.B. (PGIMER) for their guidance.

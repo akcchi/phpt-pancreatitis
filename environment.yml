@@ -3,11 +3,11 @@ channels:
   - defaults
 dependencies:
   - python=3.13
-  - anaconda::jupyter
-  - anaconda::pandas
-  - conda-forge::odfpy
-  - anaconda::scikit-learn
-  - anaconda::seaborn
-  - imbalanced-learn
-  - py-xgboost
+  - anaconda::jupyter=1.1.1
+  - anaconda::pandas=2.2.3
+  - conda-forge::odfpy=1.4.1
+  - anaconda::scikit-learn=1.6.1
+  - anaconda::seaborn=0.13.2
+  - imbalanced-learn=0.13.0
+  - py-xgboost=3.0.4
 prefix: /home/akcchi/miniconda3/envs/phpt
